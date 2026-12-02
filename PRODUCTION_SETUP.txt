@@ -1,0 +1,16 @@
+SCAM ALERT — FINAL PRODUCTION VALUES
+
+Two values are intentionally left as placeholders because they cannot be safely guessed:
+
+1) SITE URL
+Replace https://YOUR-USERNAME.github.io/YOUR-REPOSITORY with the real GitHub Pages URL in:
+- index.html (canonical / Open Graph)
+- all blog/*.html canonical / Open Graph URLs
+- robots.txt
+- sitemap.xml
+
+2) FORMSPREE FORM ID
+Replace YOUR_FORM_ID in contact.html with the real Formspree form endpoint ID.
+Do not put any private API key in the repository.
+
+After these two values are supplied, the site is ready for the remaining deployment checks.

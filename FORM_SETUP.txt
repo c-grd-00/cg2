@@ -1,0 +1,13 @@
+SCAM ALERT — FORM SETUP
+
+The Contact page is ready for Formspree.
+
+1. Create a form in Formspree.
+2. Copy your form endpoint, for example: https://formspree.io/f/xxxxxxxx
+3. Open contact.html.
+4. Replace YOUR_FORM_ID in the form action with your real form ID.
+5. Upload the updated site to GitHub Pages.
+
+The form currently refuses to submit while YOUR_FORM_ID is still present, so users cannot accidentally send reports to a non-existent endpoint.
+
+Formspree stores submissions in its dashboard and can also forward them to a configured target email.
